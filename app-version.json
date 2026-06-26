@@ -1,0 +1,9 @@
+{
+  "version": "v159-sync-timeout-fix",
+  "date": "2026-06-26",
+  "notes": "Fix sync-loading freeze at 98%; use timed Firebase reads, fast legacy restore, and always open dashboard after sync/fallback.",
+  "build": "firebase-sync-timeout-fix",
+  "updatedAt": "2026-06-26",
+  "note": "حل توقف شاشة المزامنة عند 98% مع استرجاع سريع لبيانات Firebase القديمة وفتح لوحة التحكم حتى عند بطء الاتصال.",
+  "name": "كاش توب"
+}
